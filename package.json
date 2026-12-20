@@ -1,0 +1,27 @@
+{
+  "name": "centripetal-a2a",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Centripetal A2A v0.1 minimal prototype: Identity + Handshake + Broadcast -> Local Semantic Gate over Nostr",
+  "engines": {
+    "node": ">=22.19"
+  },
+  "bin": {
+    "a2a": "src/cli.ts"
+  },
+  "scripts": {
+    "a2a": "node src/cli.ts",
+    "test": "node --test test/*.test.ts",
+    "smoke:nostr": "node scripts/smoke-nostr.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@earendil-works/pi-ai": "1.10.0",
+    "nostr-tools": "2.26.1"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.12",
+    "typescript": "7.1.2"
+  }
+}
