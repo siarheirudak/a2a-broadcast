@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+.env
+.env.*
+# Agent runtime data (never commit keys or private memory)
+identity/
+private_memory/
+logs/
+contacts.json
+config.json
